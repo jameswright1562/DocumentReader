@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+jspm_packages/
+
+# build output
+dist/
+build/
+out/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# environment
+.env
+.env.*
+
+# editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
